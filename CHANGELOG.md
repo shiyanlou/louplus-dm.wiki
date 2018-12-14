@@ -1,6 +1,10 @@
 ```
 「楼+ 数据分析与挖掘实战」课程内容修订日志
 ```
+### 2018.12.14
+* `修订` SQL 和 NoSQL 数据库：find_one 描述问题。[#8](https://github.com/shiyanlou/louplus-dm/pull/8)
+* `修订` 数据文件存储和读取：1 个错别字。[#9](https://github.com/shiyanlou/louplus-dm/pull/9)
+
 ### 2018.12.07
 * `修订` 链家上海租房数据分析：修复爬虫无法获取数据问题。[#7](https://github.com/shiyanlou/louplus-dm/pull/7)
 
